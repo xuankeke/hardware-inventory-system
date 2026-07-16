@@ -1,0 +1,90 @@
+# Feature List
+
+## 1. Authentication
+
+### Employee Login
+Users can log into the system using their username and password.
+
+Features:
+- Login
+- Logout
+- Role-based access
+
+Roles:
+- Admin
+- Staff
+
+
+## 2. Dashboard
+
+The dashboard provides an overview of the inventory.
+
+Features:
+- Total number of products
+- Number of low-stock products
+- Recent stock movements
+- Quick access buttons
+
+
+## 3. Product Management
+
+Users can manage hardware products.
+
+Features:
+- View products
+- Add products
+- Edit products
+- Delete products
+- Search products
+
+
+## 4. Category Management
+
+Users can organize products into categories.
+
+Examples:
+- Tools
+- Electrical
+- Plumbing
+- Hardware accessories
+
+
+Features:
+- View categories
+- Add categories
+- Edit categories
+- Delete categories
+
+
+## 5. Supplier Management
+
+Users can manage product suppliers.
+
+Features:
+- View suppliers
+- Add suppliers
+- Edit suppliers
+- Delete suppliers
+
+
+## 6. Inventory Management
+
+The system tracks stock quantity.
+
+Features:
+- Increase stock
+- Decrease stock
+- Record stock movement
+- Display current quantity
+- Show low-stock warning
+
+
+## 7. Reports
+
+The system generates inventory reports.
+
+Reports:
+- Low-stock report
+- Inventory report
+- Products by category
+- Recent stock movements

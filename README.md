@@ -1,6 +1,6 @@
 # Hardware Inventory Management System
 
-A full-stack inventory management system built to prepare for my software engineering internship.
+A full-stack inventory management system built to prepare for myinternship.
 
 ## Features
 

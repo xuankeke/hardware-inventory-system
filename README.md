@@ -1,16 +1,16 @@
 # Hardware Inventory Management System
 
-A full-stack inventory management system built to prepare for my software engineering internship.
+## Project Overview
 
-## Features
+This is a web-based inventory management system for a hardware store.
 
-- Employee Login
-- Dashboard
-- Product Management
-- Categories
-- Suppliers
-- Inventory Tracking
-- Reports
+The system allows employees to:
+- Log in
+- Manage products
+- Manage categories
+- Manage suppliers
+- Track inventory
+- View reports
 
 ## Technologies
 
@@ -22,3 +22,7 @@ A full-stack inventory management system built to prepare for my software engine
 - MySQL
 - Git
 - GitHub
+
+## Project Status
+
+🚧 Planning Phase
